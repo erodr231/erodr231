@@ -9,6 +9,8 @@ UI/UX Design · Web Development
 I'm a Graphic Information Technology student at Arizona State University focused on UI/UX design and front-end development. 
 I enjoy combining visual design and usability to create intuitive, engaging digital experiences.
 
+In my personal time, I love watching movies, discovering new music, and playing video games!
+
 ### Technical Skills
 **Design**: Figma, Adobe Creative Cloud, UI/UX Design
 **Development**: HTML, CSS, JavaScript
